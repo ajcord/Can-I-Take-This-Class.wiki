@@ -1,6 +1,6 @@
 Can I Take This Class offers a prediction API to enable other applications to build on this powerful data. The format of the API is outlined below.
 
-# Reference
+# API Reference
 
 ## URL
 
