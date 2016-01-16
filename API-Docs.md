@@ -35,6 +35,8 @@ JSON
 
 ### Response
 
+Formatted for clarity. The actual response is minified.
+
     {
       "overall": {
         "on_date": {
